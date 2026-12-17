@@ -5,3 +5,4 @@ ansible_password: DevOps321
 mysql_root_password: RoboShop@1
 rabbitmq_password: roboshop123
 mongodb_host: mongodb.opsbydev.online
+redis_host: redis.opsbydev.online
