@@ -1,0 +1,12 @@
+- name: configure frontend server
+  hosts: frontend
+  become: yes
+  tasks:
+  - name: disable nginx default config
+    command: dnf module disable nginx -y
+  - name: enable nginx 1.26 
+    command: dnf module enable nginx:1.26 -y
+  - name: install nginx
+    dnf:
+      name: nginx
+      state: present
