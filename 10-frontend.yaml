@@ -54,3 +54,10 @@
     service:
       name: nginx
       state: restarted
+
+  - name: delete test directory
+    ansibile.builtin.file:
+      path: /home/ec2-user/test
+      state: absent
+      tags:
+       - delete
