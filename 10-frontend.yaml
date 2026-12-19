@@ -56,7 +56,7 @@
       state: restarted
 
   - name: delete test directory
-    ansibile.builtin.file:
+    ansible.builtin.file:
       path: /home/ec2-user/test
       state: absent
     tags:
